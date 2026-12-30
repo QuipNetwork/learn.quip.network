@@ -4,4 +4,10 @@ dist/
 *.local
 .netlify/
 .vite/
+.astro/
 bun.lock
+.beads/
+.beads-*/
+.beads-credential-key
+.dolt/
+CLAUDE.md

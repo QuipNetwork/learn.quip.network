@@ -4,12 +4,20 @@
   "license": "AGPL-3.0-or-later",
   "type": "module",
   "scripts": {
-    "dev": "bunx --bun vite",
-    "build": "bunx --bun vite build",
-    "preview": "bunx --bun vite preview"
+    "dev": "bunx --bun astro dev",
+    "build": "bunx --bun astro build",
+    "preview": "bunx --bun astro preview",
+    "typecheck": "bunx --bun astro check",
+    "test": "bun test"
   },
   "devDependencies": {
-    "typescript": "5.8.3",
+    "@astrojs/check": "0.9.10",
+    "@astrojs/sitemap": "3.7.4",
+    "@types/node": "22.20.4",
+    "astro": "5.18.2",
+    "typescript": "5.8.3"
+  },
+  "overrides": {
     "vite": "^6.4.6"
   }
 }
